@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Dancers · Boss visualiser</title>
+<link rel="stylesheet" href="viz/style.css">
+</head>
+<body>
+<div class="overview">
+  <div class="kicker">Boss design · 2–4 players</div>
+  <h1>The Dancers</h1>
+  <p class="lede">A male and female ballroom pair, dancing forever: two bosses that come together, break apart and come
+    back together, faster and more violent with every phase. Three phases, four set pieces each, one song all the way through.</p>
+  <p><a class="card" style="display:inline-block" href="fight.html"><b>▶ Play the full fight</b> — every set piece in order, music running straight through</a></p>
+
+  <div class="cards">
+    <a class="card" href="phase1.html">
+      <div class="kicker">Phase 1 · 3/4 · 116 BPM</div>
+      <h2>The Waltz</h2>
+      <p>Elegant but already dangerous: a warm A♭-major waltz, the ribbon, and the Leader / Follower zones.</p>
+      <ol><li>Promenade</li><li>Rise and Fall</li><li>Ribbon Waltz</li><li>Lead &amp; Follow</li></ol>
+    </a>
+    <a class="card" href="phase2.html">
+      <div class="kicker">Phase 2 · 4/4 · 132 BPM</div>
+      <h2>The Tango</h2>
+      <p>Sharp walks, dead stops, sudden pulls. The dancers fight each other as much as they dance.</p>
+      <ol><li>Caminata</li><li>Leg Whips</li><li>Figure Eights in the Dark</li><li>Musical Statues</li></ol>
+    </a>
+    <a class="card" href="phase3.html">
+      <div class="kicker">Phase 3 · 3/4 · 176 → 214 BPM</div>
+      <h2>The Eternal Waltz</h2>
+      <p>Midnight. Both themes at once, climbing in key. Ends in a grand frenzy of every routine at full speed.</p>
+      <ol><li>The Spin</li><li>Masquerade <i>(meta)</i></li><li>Change! Change! Change!</li><li>Grand Frenzy</li></ol>
+    </a>
+  </div>
+
+  <h3>The dance language</h3>
+  <div class="rules">
+    <div><b>Two bosses, one dance.</b>The Lead (gold) and the Follow (crimson) have their own health. They start each set piece in a hold, open out to attack, and come back together.</div>
+    <div><b>Leaders and Followers.</b>Each player is dealt a role at the start of the fight. All fight long, the Lead's attacks only hit Leaders and the Follow's only hit Followers — but what they do together hits everyone. "CHANGE!" swaps roles, never positions. A soft chime means something passed through you harmlessly.</div>
+    <div><b>Telegraphed like Terraria.</b>Every big attack shows its lane, arc or area about 0.7 s before it lands — a thin flickering line or a filling shape. Enough time to react, not enough to relax.</div><div><b>A routine, then a shuffle.</b>Each phase performs its set pieces in order once, like a choreographed routine, then repeats them shuffled until its health runs out.</div>
+    <div><b>They call their moves — always on 1.</b>Every command ("STOP!", "CHANGE!", "COME!", "OUT!", "REVERSE!"…) is called on beat 1 of a bar and happens on beat 1 of the next. The difficulty is in the music.</div>
+    <div><b>One song.</b>Two motifs — the Lead's "Invitation" and the Follow's "Reply" — weave through an A♭-major waltz, an F-minor tango and a climbing finale, then return to A♭ for the death.</div>
+    <div><b>They fall together.</b>Kill one dancer more than a bar before the other and the survivor lifts their partner back up.</div>
+  </div>
+
+  <h3>Using the viewer</h3>
+  <p class="keys">Click a set piece to play it (it loops; tick Auto-advance to run on). Click anywhere once to start the music.
+    The simulated players dodge on their own; press <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or the arrow keys to take over P1.
+    <kbd>Space</kbd> pauses, <kbd>R</kbd> restarts, <kbd>[</kbd> <kbd>]</kbd> go to the previous / next set piece.
+    The panel switches between 2, 3 and 4 players, re-deals roles, slows the speed down and shows labels.
+    The B / H / S chips show which parts (Boss, Hazard, Screen) each set piece uses.</p>
+</div>
+</body>
+</html>
